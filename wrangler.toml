@@ -1,0 +1,7 @@
+name = "accept-header-test"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "VISITS"
+id = "83ffd84e7fb34219b42cbb4bc42e495d"
